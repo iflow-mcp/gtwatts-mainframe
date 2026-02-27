@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: iflow-mcp_gtwatts-mainframe
+Version: 1.0.0
+Summary: MAINFRAME MCP Server - Exposes bash functions as MCP tools
+Requires-Python: >=3.10
+Requires-Dist: mcp>=1.0.0

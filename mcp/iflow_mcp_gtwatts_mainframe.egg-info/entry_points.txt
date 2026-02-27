@@ -1,0 +1,2 @@
+[console_scripts]
+mainframe-mcp = src.server:main
